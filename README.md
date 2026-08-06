@@ -267,6 +267,13 @@ Through this project, you will gain hands-on experience in:
 Contributions, suggestions, and improvements are welcome. Feel free to fork the repository, submit issues, or create pull requests to enhance the project.
 
 ---
+## 🙏 Credits
+
+This project was inspired by the work of **Baraa** and adapted as part of my learning journey in data warehousing and analytics.
+
+Special thanks to Baraa for sharing valuable educational content and best practices on modern data warehouse design, ETL development, and dimensional modeling. The concepts and project structure served as a strong foundation, while the implementation, modifications, and enhancements in this repository reflect my own learning and hands-on practice.
+
+Thank you for contributing to the data engineering community through high-quality educational resources.
 
 # 📄 License
 
