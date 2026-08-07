@@ -1,3 +1,11 @@
+/* 
+-------------------------------------------------------------------------------------------------------------------------------------------------
+                                   DDL SCRIPTS: CREATE BRONZE TABLES
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Script purpose:
+               To create tables in bronze schema,drop if exists and re-define the ddl structure of the 'bronze' tables.
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+ */
 IF OBJECT_ID('bronze.crm_cus_info','U') IS NOT NULL
 	DROP TABLE bronze.crm_cus_info;
 CREATE TABLE bronze.crm_cus_info(
